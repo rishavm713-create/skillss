@@ -60,7 +60,7 @@ Pick the pattern that fits the candidate. Mix them. Don't make every diagram loo
 
 ### Mermaid graph (the workhorse for dependencies / call flow)
 
-Use a Mermaid `flowchart` or `graph` when the point is "X calls Y calls Z, and look at the mess." Wrap it in a Tailwind-styled card so it doesn't feel parachuted in. Style with classDef to colour leakage edges red and the deep module dark. Sequence diagrams work well for "before: 6 round-trips; after: 1."
+Use a Mermaid `flowchart` or `graph` when the point is "X calls Y calls Z, and look at the mess." Wrap it in a Tailwind-styled card so it doesn't feel parachuted in. Style with classDef to colour leakage edges red and the deep module dark. Sequence diagrams work well for "before: 6 round-trips; after: 1."\n\n**Quote code-like node labels.** Mermaid treats punctuation such as `|` as syntax in an unquoted flowchart node. Use `A[\"function name() | state: ready\"]`, not `A[function name() | state: ready]`. Quote all nontrivial node labels; keep `|` out of edge-label text because it delimits the edge label.
 
 ```html
 <div class="rounded-lg border border-slate-200 bg-white p-4">
